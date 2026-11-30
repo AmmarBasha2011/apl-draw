@@ -1,0 +1,12 @@
+{
+  "name": "draw",
+  "version": "1.0.0",
+  "title": "مكتبة draw: رسم أشكال وألوان بالعربي (ملف SVG)",
+  "description": "لوحة رسم بسيطة: دوائر ومستطيلات وخطوط ونصوص بألوان بأسماء عربية، وتتحفظ كملف SVG بيتفتح في أي متصفح. بدون حزم خارجية.",
+  "entry": "draw_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": ["apl", "arabic", "draw", "graphics", "svg"],
+  "homepage": "https://github.com/AmmarBasha2011/apl-draw"
+}
